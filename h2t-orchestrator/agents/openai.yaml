@@ -1,0 +1,4 @@
+interface:
+  display_name: "H2T Orchestrator"
+  short_description: "Điều phối thiết kế, code, kiểm thử H2T"
+  default_prompt: "Use $h2t-orchestrator to develop or review this H2T project."

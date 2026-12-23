@@ -1,0 +1,5 @@
+# Skill Manager v1.6
+- Discover ~/.agents/skills and ~/.codex/skills plus explicitly provided project roots. Inventory names, paths, content SHA-256 and malformed entrypoints. Duplicate names are potential collisions, not proof of semantic conflict. Never follow nested symlinks in hashes; flag them for review.
+- Save a lock snapshot via shell redirection to a new file. Compare with a later inventory before approving upgrades. A content lock is not a verified upstream commit or signature.
+- For a missing specialist consult catalog.md, inspect upstream license, instructions, scripts and dependencies, choose exact skill and pin an audited revision where tooling supports it. Obtain approval before installation. Keep a backup and test before promoting. Never overwrite the user's custom H2T skills or config.toml.
+- Resolve conflicting instructions by user requirements, project constraints, security and the orchestrator hierarchy. Use only one primary planning workflow. Report missing tools rather than inventing capability.

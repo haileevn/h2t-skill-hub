@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "status": "design_example_not_runtime_config",
+  "default_policy": "deny",
+  "environment": "local_mock",
+  "tools": [
+    {
+      "name": "garden.device_status",
+      "status": "proposed",
+      "effect": "read_only",
+      "required_scope": "garden:device:read",
+      "resource_authorization": "verified_identity_and_device_ownership",
+      "input_schema": {"type": "object", "properties": {"device_id": {"type": "string", "minLength": 1, "maxLength": 128}}, "required": ["device_id"], "additionalProperties": false},
+      "output_fields": ["device_id", "online", "last_seen", "moisture_percent"],
+      "timeout_ms": 3000,
+      "approval_required": false
+    }
+  ],
+  "mutations_enabled": false,
+  "audit": {"redact_secrets": true, "record_verified_principal": true, "record_correlation_id": true}
+}
